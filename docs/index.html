@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTW Raumreservierung</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">HTW Berlin</p>
+          <h1>Lernraum reservieren</h1>
+        </div>
+        <span class="step-count" id="stepCount">Schritt 1 von 5</span>
+      </header>
+
+      <nav class="progress" aria-label="Reservierungsfortschritt">
+        <span class="progress-step active" data-step="1">Campus</span>
+        <span class="progress-step" data-step="2">Gebäude</span>
+        <span class="progress-step" data-step="3">Raum</span>
+        <span class="progress-step" data-step="4">Termin</span>
+        <span class="progress-step" data-step="5">Bestätigen</span>
+      </nav>
+
+      <section id="content" aria-live="polite"></section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
